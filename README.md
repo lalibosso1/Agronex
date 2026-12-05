@@ -187,10 +187,4 @@ Abra [http://localhost:5173](http://localhost:5173) no navegador e entre com o u
 ![Suporte](docs/img/suporte.png)
 -->
 
----
 
-<div align="center">
-
-**Agronex** • Samuel Batista Viana • Larissa Queiroz Mattos Bosso
-
-</div>
